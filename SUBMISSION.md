@@ -5,3 +5,9 @@
 - В [README](README.md) описаны проект, новый вклад, ограничения и локальный запуск. В [AI_MODELS.md](AI_MODELS.md) указаны исследуемая модель и помощник.
 
 Ошибки тестов и проверки данных не подавляются; демонстрационные падения не создавались.
+
+Проверенные запуски для коммита `1355723`:
+
+- [Успешный Quality CI](https://github.com/kannekikent/llm-prompt-audit/actions/runs/47690932943).
+- [Успешный Project CI](https://github.com/kannekikent/llm-prompt-audit/actions/runs/47690932875).
+- [Скачать артефакт paired-prompt-audit](https://github.com/kannekikent/llm-prompt-audit/actions/runs/47690932875/artifacts/16003814830).
